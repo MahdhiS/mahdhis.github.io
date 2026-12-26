@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- What Google shows in search results -->
+  <title>Mahdhi Shafraz | Data Science and Data Engineering</title>
+  <meta name="description" content="Mahdhi Shafraz is a Data Science undergraduate at SLIIT, Sri Lanka, building data pipelines and machine learning models. Open to internships.">
+  <link rel="canonical" href="https://mahdhis.github.io/">
+
+  <!-- What LinkedIn and WhatsApp show when someone shares the link -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Mahdhi Shafraz | Data Science and Data Engineering">
+  <meta property="og:description" content="Data Science undergraduate at SLIIT, Sri Lanka. Open to internships.">
+  <meta property="og:url" content="https://mahdhis.github.io/">
+  <meta property="og:image" content="https://mahdhis.github.io/images/banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;800&family=Jersey+10&display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tells Google that this page, the GitHub and the LinkedIn are the same person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Mahdhi Shafraz",
+      "alternateName": "MahdhiS",
+      "description": "Data Science undergraduate at SLIIT, Sri Lanka, working in data science and data engineering.",
+      "url": "https://mahdhis.github.io/",
+      "sameAs": [
+        "https://github.com/MahdhiS",
+        "https://www.linkedin.com/in/mahdhi-shafraz/"
+      ]
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <header>
+    <div class="sky">
+      <img class="banner" src="images/banner.jpg" width="1344" height="756"
+           alt="Pixel art of a person coding beside Kandy Lake at night, with the words: Hello world, I'm Mahdhi!">
+      <!-- Soft glows on top of the stars, the street lamps and the laptop in the picture -->
+      <span class="glow star" style="left: 54.3%; top: 12.7%"></span>
+      <span class="glow star" style="left: 37.9%; top: 18.8%"></span>
+      <span class="glow star" style="left: 11.8%; top: 13.1%"></span>
+      <span class="glow star" style="left: 44.1%; top: 1.9%"></span>
+      <span class="glow star" style="left: 84%; top: 7.7%"></span>
+      <span class="glow lamp" style="left: 3.1%; top: 56.2%"></span>
+      <span class="glow lamp" style="left: 8.1%; top: 56.7%"></span>
+      <span class="glow lamp" style="left: 14.3%; top: 58.3%"></span>
+      <span class="glow lamp" style="left: 23.8%; top: 58.3%"></span>
+      <span class="glow laptop" style="left: 26.4%; top: 77.0%"></span>
+      <span class="shooting-star"></span>
+      <!-- Data flows through the network, into the database, and up the chart to the big star.
+           In each circle, keyTimes says when it moves, as a share of the 8-second loop. -->
+      <svg class="flow" viewBox="0 52 1344 640" aria-hidden="true">
+        <circle r="4" opacity="0">
+          <animateMotion path="M305 127 L363 127 L433 194 L509 172 L578 172" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.05;0.4;1"/>
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.05;0.4;1"/>
+        </circle>
+        <circle r="4" opacity="0">
+          <animateMotion path="M305 172 L363 172 L433 100 L509 172 L578 172" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.05;0.4;1"/>
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.05;0.4;1"/>
+        </circle>
+        <circle r="4" opacity="0">
+          <animateMotion path="M305 217 L363 217 L433 148 L509 172 L578 172" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.05;0.4;1"/>
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.05;0.4;1"/>
+        </circle>
+        <circle r="5" opacity="0">
+          <animateMotion path="M668 172 L693 172 L730 133 L764 158 L833 87" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5;0.75;1"/>
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.5;0.75;1"/>
+        </circle>
+        <circle class="big-star" cx="833" cy="87" r="46" opacity="0">
+          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.74;0.78;0.95;1"/>
+        </circle>
+        <defs>
+          <radialGradient id="star-light"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+        </defs>
+      </svg>
+    </div>
+    <div class="wrap intro">
+      <div>
+        <h1>Mahdhi Shafraz</h1>
+        <p>I'm a third-year Data Science undergraduate at SLIIT, Sri Lanka. I build data pipelines and machine learning models, and I'm looking for an internship in data science or data engineering.</p>
+      </div>
+      <nav aria-label="Contact links">
+        <a class="button main" href="mailto:mahdhi.dev@gmail.com">Email me</a>
+        <a class="button" href="https://github.com/MahdhiS">GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/mahdhi-shafraz/">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="wrap awards" aria-label="Achievements">
+      <ul>
+        <li>2nd place out of 100+ teams, SLIIT CodeFest Datathon 2026 (national competition)</li>
+        <li>Best Presenter Award, DTecBiz 2026 Research Symposium</li>
+        <li>CGPA 3.98 / 4.00, Dean's List in all 4 semesters</li>
+      </ul>
+    </section>
+
+    <!-- Project 1: Shelfcast. The tag and the order slip come from the Shelfcast app -->
+    <section class="light pale">
+      <div class="wrap">
+
+        <h2>Shelfcast: Grocery Demand Forecasting System</h2>
+        <div class="two top">
+          <div>
+            <p class="subtitle">End-to-end ELT pipeline, dbt data warehouse and LightGBM forecasting on 125 million rows of sales data</p>
+            <p>Forecasts two weeks of sales for every item in 54 supermarkets, suggests how much to order, and warns about sudden sales spikes. The data is 4.5 years of real sales from Corporación Favorita, a grocery chain in Ecuador.</p>
+            <p><a href="https://github.com/MahdhiS/shelfcast">See the Shelfcast code on GitHub</a></p>
+          </div>
+          <div class="tag play">
+            <p class="tag-number count">20.3%</p>
+            <p class="tag-title">fewer unsold units</p>
+            <p>than the same ordering method using a 4-week average, on two weeks of sales the models never saw.</p>
+          </div>
+        </div>
+
+        <div class="diagram" tabindex="0" role="region" aria-label="Shelfcast architecture diagram">
+          <img src="images/shelfcast_architecture.png" width="1284" height="690" loading="lazy"
+               alt="Shelfcast architecture: data sources, PostgreSQL and dbt warehouse, Databricks features, LightGBM models, FastAPI app and Power BI report">
+        </div>
+
+        <div class="two part play">
+          <div>
+            <h3>Data engineering</h3>
+            <ul class="tools play">
+              <li><img src="images/tools/python.png" alt="">Python</li>
+              <li><img src="images/tools/sql.png" alt="">SQL</li>
+              <li><img src="images/tools/postgresql.png" alt="">PostgreSQL</li>
+              <li><img src="images/tools/dbt.png" alt="">dbt</li>
+              <li><img src="images/tools/databricks.png" alt="">Databricks</li>
+              <li><img src="images/tools/pyspark.png" alt="">PySpark</li>
+            </ul>
+            <ul>
+              <li>Built an ELT pipeline in Python that bulk-loaded 125 million rows of raw sales data (4.65 GB) into PostgreSQL.</li>
+              <li>Collected daily weather data for 22 cities from the Open-Meteo REST API and added it to the warehouse.</li>
+              <li>Designed a data warehouse in dbt using dimensional modelling, with fact and dimension tables across staging, intermediate and marts layers.</li>
+              <li>Automated data quality checks with dbt tests, covering unique keys, referential integrity and reconciliation of totals.</li>
+              <li>Ported the warehouse from PostgreSQL to Databricks (Delta tables) using the same dbt project.</li>
+              <li>Built a 160-million-row feature table with PySpark on Databricks, because PostgreSQL would have been too slow at that size.</li>
+              <li>Engineered lag and moving-average features using only data available 14 days before each forecast, to prevent data leakage.</li>
+            </ul>
+          </div>
+          <table class="play">
+            <caption>Shelfcast in numbers</caption>
+            <tr><th>Raw sales rows loaded</th><td class="count">125,497,040</td></tr>
+            <tr><th>Weather rows from the API</th><td class="count">37,136</td></tr>
+            <tr><th>dbt models</th><td class="count">18</td></tr>
+            <tr><th>dbt data tests</th><td class="count">49</td></tr>
+            <tr><th>Feature table rows</th><td class="count">160,737,414</td></tr>
+            <tr><th>Rows checked for leakage</th><td class="count">157,330,839</td></tr>
+            <tr><th>Rows that failed</th><td class="count">0</td></tr>
+          </table>
+        </div>
+
+        <div class="two part play">
+          <div>
+            <h3>Data science</h3>
+            <ul class="tools play">
+              <li><img src="images/tools/python.png" alt="">Python</li>
+              <li><img src="images/tools/scikit-learn.png" alt="">scikit-learn</li>
+              <li><img src="images/tools/lightgbm.png" alt="">LightGBM</li>
+              <li><img src="images/tools/optuna.png" alt="">Optuna</li>
+              <li><img src="images/tools/shap.png" alt="">SHAP</li>
+            </ul>
+            <ul>
+              <li>Carried out hypothesis-driven exploratory data analysis (EDA) on sales, promotions, holidays and weather, and used the findings to choose the features.</li>
+              <li>Set a 4-week average as the baseline, tested Ridge regression, then moved to LightGBM.</li>
+              <li>Used time-series cross-validation (4 folds) and tuned hyperparameters with Optuna. On the final test set, two-week forecasts had 13.9% lower error than the baseline.</li>
+              <li>Turned the forecasts into order quantities with safety stock.</li>
+              <li>Built a LightGBM classifier that predicts sales spikes, and explained its predictions with SHAP.</li>
+            </ul>
+          </div>
+          <!-- Each bar's width is its number, so 61.0% is 61% wide -->
+          <div class="play">
+            <h4>Forecast error (WAPE) in cross-validation, lower is better</h4>
+            <p class="bar-name">4-week average <strong>61.0%</strong></p>
+            <div class="bar" style="width: 61%"></div>
+            <p class="bar-name">Ridge regression <strong>57.6%</strong></p>
+            <div class="bar" style="width: 57.6%"></div>
+            <p class="bar-name">LightGBM <strong>53.3%</strong></p>
+            <div class="bar best" style="width: 53.3%"></div>
+
+            <h4>Spike warnings that were right (precision), higher is better</h4>
+            <p class="bar-name">Simple promotion rule <strong>8%</strong></p>
+            <div class="bar" style="width: 8%"></div>
+            <p class="bar-name">LightGBM classifier <strong>37%</strong></p>
+            <div class="bar best" style="width: 37%"></div>
+          </div>
+        </div>
+
+        <div class="two part play">
+          <div>
+            <h3>Deployment and reporting</h3>
+            <ul class="tools play">
+              <li><img src="images/tools/mlflow.png" alt="">MLflow</li>
+              <li><img src="images/tools/fastapi.png" alt="">FastAPI</li>
+              <li><img src="images/tools/docker.png" alt="">Docker</li>
+              <li><img src="images/tools/github-actions.png" alt="">GitHub Actions</li>
+              <li><img src="images/tools/postgresql.png" alt="">PostgreSQL</li>
+              <li><img src="images/tools/power-bi.png" alt="">Power BI</li>
+            </ul>
+            <ul>
+              <li>Used MLflow for experiment tracking and model versioning, and ran batch inference into PostgreSQL.</li>
+              <li>Built a web app and REST API with FastAPI to show orders, spike warnings and forecast accuracy.</li>
+              <li>Containerised the app with Docker and set up a CI pipeline in GitHub Actions that runs 29 automated tests on every push.</li>
+              <li>Built a 3-page Power BI report using Power Query, DAX measures and row-level security.</li>
+            </ul>
+          </div>
+          <div class="play">
+            <div class="slip">
+              <p class="slip-title">Shelfcast order slip</p>
+              <p class="slip-title">Item 2101795, beauty</p>
+              <p class="slip-small">Store 1, Quito. For 2 to 15 August 2017.</p>
+              <dl>
+                <dt>Based on</dt><dd>forecast model</dd>
+                <dt>Expected, 2 weeks</dt><dd>26.6 units</dd>
+                <dt>4-week average said</dt><dd>14.5 units</dd>
+                <dt>Safety margin</dt><dd>+72.17%</dd>
+                <dt class="total">Order</dt><dd class="total">46 units</dd>
+              </dl>
+            </div>
+            <p class="slip-note">One order from the app. Every order shows how it was worked out.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Project 2: KitchenRadar -->
+    <section class="light kitchen">
+      <div class="wrap">
+      <h2>KitchenRadar: Restaurant Inspection Risk Ranking</h2>
+      <div class="two top">
+        <div>
+          <p class="subtitle">In progress: a weekly data pipeline and a binary classification model on live NYC data, measured with Recall@300</p>
+          <p>New York cannot inspect every restaurant on time. KitchenRadar will rank them by risk every week, so inspectors know which ones to visit first.</p>
+          <p><a href="https://github.com/MahdhiS/kitchen-radar">Follow KitchenRadar on GitHub</a></p>
+        </div>
+        <!-- Ten plates: 7 inspected, 3 not inspected -->
+        <div class="play">
+          <div class="plates" role="img" aria-label="10 plates. 7 are inspected and 3 are not.">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="missed"></i><i class="missed"></i><i class="missed"></i>
+          </div>
+          <p class="plates-text"><strong class="marker">About 3 in 10 restaurants were not inspected</strong> in New York City in fiscal year 2026. The target was to inspect all of them.</p>
+        </div>
+      </div>
+
+      <div class="diagram" tabindex="0" role="region" aria-label="KitchenRadar planned architecture diagram">
+        <img src="images/kitchen_radar_architecture.png" width="1244" height="650" loading="lazy"
+             alt="KitchenRadar planned architecture: two APIs, Python, Cloud Storage, BigQuery and dbt, scikit-learn and MLflow, and Data Studio, orchestrated by Airflow">
+      </div>
+
+      <div class="two part play">
+        <div>
+          <h3>Why it matters</h3>
+          <ul>
+            <li>The city inspected 71.0% of its restaurants in fiscal year 2026, down from 99.5% in 2019. It gives the reason: "ongoing staffing constraints".</li>
+            <li>After a score of 28 or more (a C), the city plans to start the next round of inspections 3 to 5 months after the re-inspection. I checked 4,444 of these inspections, and only 26.2% had the next initial inspection within one year.</li>
+            <li>The Fire Department already uses a machine learning risk score to schedule its building inspections. In the city's list of these tools, I found none that helps to choose which restaurant to inspect.</li>
+          </ul>
+          <p><a href="https://github.com/MahdhiS/kitchen-radar/blob/main/docs/why_this_matters.md">Read the full story, with sources</a></p>
+        </div>
+        <div>
+          <div class="play">
+            <h4>Next initial inspection after a score of 28 or more</h4>
+            <!-- The two parts add up to 100% -->
+            <div class="split">
+              <div class="within" style="width: 26.2%">26.2%</div>
+              <div class="later" style="width: 73.8%">About 74%</div>
+            </div>
+            <div class="split-names"><span>Within one year</span><span>Not within one year</span></div>
+          </div>
+          <figure>
+            <a href="images/nyc_report_2026.png"><img src="images/nyc_report_2026.png" width="1148" height="398" loading="lazy"
+               alt="Highlighted page from the city's 2026 report: 71.0% of restaurants inspected, behind the 100% target because of ongoing staffing constraints"></a>
+            <figcaption>The city's own report. Highlights are mine. Source: <a href="https://nyc.gov/assets/operations/downloads/pdf/mmr2026/dohmh.pdf">Mayor's Management Report 2026</a>, Goal 3b.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="two part play">
+        <div>
+          <h3>Data profiling <span class="status">Done</span></h3>
+          <ul class="tools play">
+            <li><img src="images/tools/python.png" alt="">Python</li>
+            <li><img src="images/tools/pandas.png" alt="">pandas</li>
+            <li><img src="images/tools/jupyter.png" alt="">Jupyter</li>
+          </ul>
+          <ul>
+            <li>Profiled two public sources, the restaurant inspections and the 311 food complaints, and wrote a data dictionary for each.</li>
+            <li>Logged 26 data issues, each with its evidence, how many rows it affects and what to do about it.</li>
+            <li>Tested how each table changes. The city rewrites the whole inspections table, so it needs a full snapshot every week. The complaints can use an incremental load with a watermark.</li>
+            <li>Checked if the two sources connect. 79.7% of the food complaints about restaurants reach a restaurant, through the ID of the piece of land (<code>bbl</code>).</li>
+          </ul>
+          <p><a href="https://github.com/MahdhiS/kitchen-radar/blob/main/docs/data_profiling.md">Data profiling report</a> and <a href="https://github.com/MahdhiS/kitchen-radar/blob/main/docs/data_issues.md">data quality issue log</a></p>
+        </div>
+        <div>
+          <table class="play">
+            <caption>KitchenRadar in numbers</caption>
+            <tr><th>Inspection rows profiled</th><td class="count">296,005</td></tr>
+            <tr><th>Restaurants</th><td class="count">31,519</td></tr>
+            <tr><th>311 complaints profiled</th><td class="count">372,417</td></tr>
+            <tr><th>Data issues logged</th><td class="count">26</td></tr>
+            <tr><th>Initial inspections with a bad score</th><td class="count">17.7%</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="two part play">
+        <div>
+          <h3>Data pipeline <span class="status">Building now</span></h3>
+          <ul class="tools play">
+            <li><img src="images/tools/python.png" alt="">Python</li>
+            <li>Parquet</li>
+          </ul>
+          <h4>Next</h4>
+          <ul class="tools play">
+            <li><img src="images/tools/airflow.png" alt="">Airflow</li>
+            <li><img src="images/tools/cloud-storage.png" alt="">Cloud Storage</li>
+            <li><img src="images/tools/bigquery.png" alt="">BigQuery</li>
+            <li><img src="images/tools/dbt.png" alt="">dbt</li>
+            <li><img src="images/tools/docker.png" alt="">Docker</li>
+            <li><img src="images/tools/github-actions.png" alt="">GitHub Actions</li>
+          </ul>
+          <ul>
+            <li>Wrote the extraction script for the inspections. It downloads the table in pages, retries temporary errors, and saves a dated Parquet file only if the download is complete.</li>
+            <li>Next: load the raw files to Cloud Storage and BigQuery, clean them with dbt, and keep the history of every score (SCD Type 2).</li>
+            <li>Many restaurants can share one piece of land, and a complaint does not say which one it is about. So the pipeline will share the complaints equally (allocation), which keeps the total correct.</li>
+          </ul>
+        </div>
+        <figure>
+          <a href="images/complaint_sharing.png"><img src="images/complaint_sharing.png" width="1244" height="670" loading="lazy"
+             alt="Made-up example: six complaints at one piece of land are shared equally between three restaurants, so each one gets two"></a>
+          <figcaption>How complaints are shared between restaurants on the same land. Made-up example.</figcaption>
+        </figure>
+      </div>
+
+      <div class="two part play">
+        <div>
+          <h3>Machine learning <span class="status">Planned</span></h3>
+          <ul class="tools play">
+            <li><img src="images/tools/scikit-learn.png" alt="">scikit-learn</li>
+            <li><img src="images/tools/mlflow.png" alt="">MLflow</li>
+            <li><img src="images/tools/data-studio.png" alt="">Data Studio</li>
+          </ul>
+          <ul>
+            <li>Predict the probability that a restaurant scores 28 or more at its next initial inspection.</li>
+            <li>Rank the top 300 each week. I chose 300 because the city does a median of 306.5 initial inspections a week.</li>
+            <li>Use Recall@300, not accuracy. A model that always says "not bad" would have 82.3% accuracy and find no bad restaurant.</li>
+            <li>The model must beat two baselines: a random order, and visiting the highest previous score first.</li>
+          </ul>
+        </div>
+        <figure>
+          <a href="images/nyc_fire_department_tool.png"><img class="crop" src="images/nyc_fire_department_tool.png" width="840" height="706" loading="lazy"
+             alt="Highlighted page from the city's report on algorithmic tools: the Fire Department's risk scores are used to schedule building inspections"></a>
+          <figcaption>The idea already works this way at the Fire Department. Highlights are mine. Source: <a href="https://www.nyc.gov/assets/oti/downloads/pdf/reports/LL35%20Report%202025%20-%20Final%20-%202026-03-27.pdf">NYC algorithmic tools report 2025</a>, page 63.</figcaption>
+        </figure>
+      </div>
+      </div>
+    </section>
+
+    <!-- Project 3: Hotel Cancellation Risk -->
+    <section class="light pale">
+      <div class="wrap">
+      <h2>Hotel Booking Cancellation Risk</h2>
+      <p class="subtitle">XGBoost classification and K-Means segmentation, combined into a deposit policy</p>
+      <p>Decides which hotel bookings should pay a deposit. I led a team of 4, grouped the bookings into customer segments, and built the deposit rule. The rule catches 66% of cancellations on test data.</p>
+      <ul class="tools play">
+        <li><img src="images/tools/python.png" alt="">Python</li>
+        <li><img src="images/tools/pandas.png" alt="">pandas</li>
+        <li><img src="images/tools/scikit-learn.png" alt="">scikit-learn</li>
+        <li>XGBoost</li>
+        <li><img src="images/tools/jupyter.png" alt="">Jupyter</li>
+      </ul>
+      <p><a href="https://github.com/MahdhiS/hotel-cancellation">See the hotel project on GitHub</a> or <a href="https://youtu.be/-P9RIEfNi5k">watch the demo video</a>.</p>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2>Tools and skills</h2>
+      <dl>
+        <dt>Languages and databases</dt>
+        <dd>
+          <ul class="tools play">
+            <li><img src="images/tools/python.png" alt="">Python</li>
+            <li><img src="images/tools/sql.png" alt="">SQL</li>
+            <li><img src="images/tools/r.png" alt="">R</li>
+            <li><img src="images/tools/postgresql.png" alt="">PostgreSQL</li>
+            <li><img src="images/tools/sql-server.png" alt="">SQL Server</li>
+            <li><img src="images/tools/mysql.png" alt="">MySQL</li>
+          </ul>
+          SQL joins, CTEs and window functions
+        </dd>
+        <dt>Pipelines and DevOps</dt>
+        <dd>
+          <ul class="tools play">
+            <li><img src="images/tools/dbt.png" alt="">dbt</li>
+            <li><img src="images/tools/databricks.png" alt="">Databricks</li>
+            <li><img src="images/tools/pyspark.png" alt="">PySpark</li>
+            <li><img src="images/tools/docker.png" alt="">Docker</li>
+            <li><img src="images/tools/github-actions.png" alt="">GitHub Actions</li>
+            <li><img src="images/tools/git.png" alt="">Git</li>
+          </ul>
+          ELT and ETL pipelines, dimensional modelling, data quality testing, CI, automated tests with pytest
+        </dd>
+        <dt>Machine learning</dt>
+        <dd>
+          <ul class="tools play">
+            <li><img src="images/tools/scikit-learn.png" alt="">scikit-learn</li>
+            <li><img src="images/tools/lightgbm.png" alt="">LightGBM</li>
+            <li><img src="images/tools/optuna.png" alt="">Optuna</li>
+            <li><img src="images/tools/shap.png" alt="">SHAP</li>
+            <li><img src="images/tools/mlflow.png" alt="">MLflow</li>
+          </ul>
+          Regression, classification, clustering, ensemble methods, time-series forecasting, feature engineering, cross-validation
+        </dd>
+        <dt>Statistics</dt>
+        <dd>
+          Hypothesis testing (z-test, t-test, chi-square, ANOVA), effect sizes, confidence intervals, exploratory data analysis (EDA)
+        </dd>
+        <dt>Analytics and BI</dt>
+        <dd>
+          <ul class="tools play">
+            <li><img src="images/tools/pandas.png" alt="">pandas</li>
+            <li><img src="images/tools/numpy.png" alt="">NumPy</li>
+            <li><img src="images/tools/matplotlib.png" alt="">Matplotlib</li>
+            <li><img src="images/tools/seaborn.png" alt="">Seaborn</li>
+            <li><img src="images/tools/jupyter.png" alt="">Jupyter</li>
+            <li><img src="images/tools/power-bi.png" alt="">Power BI</li>
+          </ul>
+          ggplot2, Power Query, DAX, row-level security
+        </dd>
+        <dt>AI apps and APIs</dt>
+        <dd>
+          <ul class="tools play">
+            <li><img src="images/tools/langchain.png" alt="">LangChain</li>
+            <li><img src="images/tools/chromadb.png" alt="">ChromaDB</li>
+            <li><img src="images/tools/gemini-api.png" alt="">Gemini API</li>
+            <li><img src="images/tools/claude.png" alt="">Claude</li>
+            <li><img src="images/tools/fastapi.png" alt="">FastAPI</li>
+          </ul>
+          Retrieval-Augmented Generation (RAG), embeddings, vector databases, semantic search, prompt design, REST APIs
+        </dd>
+        <dt>Certifications</dt>
+        <dd>
+          Supervised Machine Learning (DeepLearning.AI and Stanford Online), Data Analysis with Python (IBM), Python for Data Science &amp; AI (IBM)
+        </dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p><a class="button main" href="mailto:mahdhi.dev@gmail.com">mahdhi.dev@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <!-- Magnus, the chess knight in the corner. knight.js shows him and holds his messages -->
+  <aside class="knight" aria-label="Magnus the chess knight" hidden>
+    <div class="bubble">
+      <div aria-live="polite">
+        <strong></strong>
+        <p></p>
+      </div>
+      <span class="counter"></span>
+      <button class="close" aria-label="Close this message">&times;</button>
+    </div>
+    <button class="horse" aria-label="Show the next message from Magnus"><img src="images/knight.svg" alt=""></button>
+  </aside>
+
+  <script src="script.js"></script>
+  <script src="knight.js"></script>
+</body>
+</html>

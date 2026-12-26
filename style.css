@@ -1,0 +1,416 @@
+/* Colours
+   Blue is the main colour, from the night sky in the banner.
+   Yellow, from the lamps, is only for the things a visitor should not miss:
+   my name, the main results and the contact buttons. */
+:root {
+  --night: #07122e;   /* top of the page, headings and text */
+  --blue: #1546c0;    /* links, best results, last section */
+  --soft: #b4c5ea;    /* bars that are not the best result */
+  --pale: #e6eefc;    /* background of every second project */
+  --grey: #46536e;    /* small notes */
+  --yellow: #ffd23f;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--white);
+  font: 17px/1.6 "Atkinson Hyperlegible", Arial, sans-serif;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+h1, h2 {
+  font-family: "Jersey 10", "Courier New", monospace;
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 0 0 12px;
+}
+h1 { font-size: 64px; color: var(--yellow); }
+h2 { font-size: 48px; }
+h3 { font-size: 20px; line-height: 1.3; margin: 0 0 6px; }
+p  { margin: 0 0 16px; max-width: 65ch; }
+a  { color: var(--yellow); text-underline-offset: 3px; }
+a:focus-visible, .diagram:focus-visible { outline: 3px solid #4da3ff; outline-offset: 3px; }
+
+/* Keeps the content in the middle with space on both sides */
+.wrap { max-width: 1160px; margin: 0 auto; padding: 56px 20px; }
+
+/* Top of the page */
+.sky { overflow: hidden; position: relative; max-width: 1344px; margin: 0 auto; }
+.banner {
+  width: 100%;
+  aspect-ratio: 1344 / 640;
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+/* On wide screens, fade the banner's sides into the background */
+@media (min-width: 1344px) {
+  .banner { mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent); }
+}
+.intro { display: flex; flex-wrap: wrap; gap: 20px 48px; justify-content: space-between; align-items: center; padding-block: 32px; }
+.intro > div { flex: 1 1 420px; }
+.intro p { margin: 0; font-size: 19px; }
+nav { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid var(--yellow);
+  font-weight: 700;
+  text-decoration: none;
+}
+.button.main { background: var(--yellow); color: var(--night); }
+.button:hover { text-decoration: underline; }
+
+/* Achievements */
+.awards { padding-block: 0 48px; }
+.awards ul { margin: 0; padding-left: 20px; }
+.awards li { margin-bottom: 6px; }
+
+/* Projects */
+.subtitle { font-size: 22px; line-height: 1.35; font-weight: 700; margin-bottom: 24px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; }
+.two > * { min-width: 0; }
+
+/* Projects have dark text on a light background, because it is easier to read */
+.light { background: var(--white); color: var(--night); }
+.pale { background: var(--pale); }
+.light a { color: var(--blue); font-weight: 700; }
+
+/* Tool names with their logos, used in every project */
+.tools, .part .tools { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 18px; padding: 0; }
+.tools li, .part .tools li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 5px 12px 5px 8px;
+  background: var(--white);
+  color: var(--night);
+  font-size: 16px;
+  font-weight: 700;
+}
+.tools img { height: 24px; width: auto; }
+.kitchen .tools li { background: var(--pale); }
+.kitchen .tools img { mix-blend-mode: multiply; }  /* hides the white behind the logos */
+h4 { font-size: 17px; line-height: 1.35; margin: 0 0 8px; }
+
+/* Shelfcast */
+.part h3, .tag-number, .tag-title { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 800; }
+.part h3 { font-size: 34px; line-height: 1.1; margin-bottom: 14px; }
+.part h4 { font-size: 17px; line-height: 1.35; margin: 0 0 10px; }
+.part ul { margin: 0 0 16px; padding-left: 20px; }
+.part li { margin-bottom: 10px; }
+.top { align-items: center; }
+
+/* The yellow shelf tag */
+.tag {
+  background: var(--yellow);
+  padding: 28px 32px 28px 56px;
+  clip-path: polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 calc(100% - 18px), 0 18px);
+  transform: rotate(-1.2deg);
+  position: relative;
+}
+.tag::before {  /* the hole it hangs from */
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: calc(50% - 9px);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--pale);
+}
+.tag p { margin: 0; }
+.tag .tag-number { font-size: 128px; line-height: 0.9; }
+.tag .tag-title { font-size: 34px; line-height: 1.1; margin-bottom: 8px; }
+
+.diagram { overflow-x: auto; background: var(--white); padding: 12px; margin: 40px 0 0; }
+.diagram img { width: 100%; min-width: 760px; }
+
+/* Data engineering, Data science, Deployment and reporting */
+.part { position: relative; margin-top: 48px; padding-top: 30px; }
+.part::before {  /* the blue line above each part */
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 6px;
+  background: var(--blue);
+}
+
+table { width: 100%; border-collapse: collapse; background: var(--white); align-self: start; }
+caption { background: var(--night); color: var(--white); font-weight: 700; text-align: left; padding: 10px 16px; }
+th, td { padding: 11px 16px; border-bottom: 1px solid #d5deef; }
+th { text-align: left; font-weight: 400; }
+td { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.bar { background: var(--soft); height: 20px; margin-bottom: 14px; }
+.bar.best { background: var(--blue); }
+.bar-name { margin: 0 0 4px; }
+.bar + h4 { margin-top: 30px; }
+
+/* The order slip, like a till receipt */
+.slip {
+  max-width: 440px;
+  margin: 0 auto;
+  background: #fffef8;
+  padding: 24px 24px 32px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 16px;
+  /* zigzag bottom edge */
+  mask: conic-gradient(from -45deg at bottom, transparent, #000 1deg 89deg, transparent 90deg) 50% / 16px 100%;
+}
+.slip p { text-align: center; margin: 0 0 4px; }
+.slip-title { font-weight: 700; }
+.slip .slip-small { font-size: 14px; }
+.slip dl { grid-template-columns: 1fr auto; gap: 8px 12px; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--night); }
+.slip dt { font-weight: 400; color: var(--night); }
+.slip dd { font-weight: 700; text-align: right; margin: 0; }
+.slip .total { font-size: 22px; font-weight: 700; border-top: 1px dashed var(--night); padding-top: 12px; margin-right: -12px; }
+.slip dd.total { margin-right: 0; }
+.slip-note { text-align: center; margin: 14px auto 0; font-size: 16px; }
+
+/* KitchenRadar */
+.kitchen .diagram, .kitchen table, figure img { border: 1px solid #c3cfe6; }
+.status { font: 700 16px/1 "Atkinson Hyperlegible", Arial, sans-serif; color: var(--blue); margin-left: 8px; white-space: nowrap; }
+code { font-family: "Courier New", Courier, monospace; font-weight: 700; }
+
+/* Ten plates, seen from above */
+.plates { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; max-width: 460px; margin-bottom: 18px; }
+.plates i {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f3f7ff 52%, #8fa6d8 53% 56%, var(--soft) 57%);
+}
+.plates .missed { background: none; border: 3px dashed var(--blue); }
+.plates-text { margin: 0; }
+
+.split { display: flex; font-weight: 700; }
+.split div { padding: 12px; }
+.within { background: var(--soft); }
+.later { background: var(--blue); color: var(--white); }
+.split-names { display: flex; justify-content: space-between; margin: 4px 0 28px; }
+figure { margin: 0; }
+figure .crop { width: 100%; aspect-ratio: 840 / 445; object-fit: cover; object-position: top; }
+figcaption { font-size: 15px; margin-top: 8px; color: var(--grey); }
+
+/* Tools list */
+dl { display: grid; grid-template-columns: 260px 1fr; gap: 28px 32px; margin: 24px 0 0; }
+dt { font-weight: 700; color: var(--soft); }
+dd { margin: 0; }
+dd .tools { margin-bottom: 8px; }
+
+footer { background: var(--blue); }
+footer p:last-child { margin: 0; }
+
+/* ---------- Animations ----------
+   script.js adds .animate to the page, and .seen to a .play box when it scrolls into view.
+   Without JavaScript, or if the visitor prefers less motion, everything is simply shown. */
+
+/* 1. The banner: stars twinkle, lamps and the laptop glow */
+.glow, .flow { display: none; }
+.animate .glow {
+  display: block;
+  position: absolute;
+  width: 3%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgb(255 226 130 / 0.8), transparent 65%);
+  animation: glow 5s ease-in-out infinite;
+}
+.animate .lamp { width: 6%; animation-duration: 7s; }
+.animate .laptop {
+  width: 22%;
+  background: radial-gradient(circle, rgb(130 235 225 / 0.4), transparent 65%);
+  animation-duration: 6s;
+}
+.animate .glow:nth-of-type(2n) { animation-delay: -1.7s; }
+.animate .glow:nth-of-type(3n) { animation-delay: -3.4s; }
+@keyframes glow { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+
+/* The moving dots in the banner */
+.animate .flow { display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.sky .flow { fill: #fffbe6; filter: drop-shadow(0 0 5px var(--yellow)); }
+.big-star { fill: url(#star-light); }
+
+/* A shooting star crosses the sky every 12 seconds */
+.shooting-star { display: none; }
+.animate .shooting-star {
+  display: block;
+  position: absolute;
+  left: 96%;
+  top: 3%;
+  width: 9%;
+  height: 2px;
+  background: linear-gradient(to right, #fffbe6, transparent);
+  opacity: 0;
+  animation: shoot 12s linear 3s infinite;
+}
+@keyframes shoot {
+  0% { opacity: 0; transform: rotate(-22deg) translateX(0); }
+  1% { opacity: 1; }
+  6% { opacity: 0; transform: rotate(-22deg) translateX(-300%); }
+  100% { opacity: 0; transform: rotate(-22deg) translateX(-300%); }
+}
+
+/* 2. The shelf tag swings once from its hole */
+.tag { transform-origin: 29px 50%; }
+.animate .tag.seen { animation: swing 1.2s ease-out; }
+@keyframes swing {
+  0% { transform: rotate(5deg); }
+  35% { transform: rotate(-4deg); }
+  65% { transform: rotate(0.5deg); }
+  100% { transform: rotate(-1.2deg); }
+}
+
+/* 3. Bars grow from left to right */
+.animate .bar, .animate .split { clip-path: inset(0 100% 0 0); }
+.animate .seen .bar, .animate .seen .split { clip-path: inset(0); transition: clip-path 0.9s ease-out; }
+
+/* 4. The order slip prints, line by line */
+.animate .slip { clip-path: inset(0 0 100% 0); }
+.animate .seen .slip { clip-path: inset(0); transition: clip-path 1.4s steps(9); }
+
+/* 5. The three plates that were not inspected appear, one after the other */
+.animate .plates .missed { opacity: 0; }
+.animate .seen .plates .missed { opacity: 1; transition: opacity 0.6s 0.4s; }
+.animate .seen .plates .missed:nth-child(9) { transition-delay: 0.9s; }
+.animate .seen .plates .missed:nth-child(10) { transition-delay: 1.4s; }
+
+/* 6. The blue line above each part draws itself */
+.animate .part::before { transform: scaleX(0); transform-origin: left; }
+.animate .part.seen::before { transform: none; transition: transform 0.8s ease-out; }
+
+/* 7. Tool names appear one after the other */
+.animate .tools li { opacity: 0; }
+.animate .tools.seen li { opacity: 1; animation: pop 0.35s ease-out backwards; }
+.animate .tools li:nth-child(2) { animation-delay: 0.07s; }
+.animate .tools li:nth-child(3) { animation-delay: 0.14s; }
+.animate .tools li:nth-child(4) { animation-delay: 0.21s; }
+.animate .tools li:nth-child(5) { animation-delay: 0.28s; }
+.animate .tools li:nth-child(6) { animation-delay: 0.35s; }
+@keyframes pop { from { opacity: 0; transform: translateY(8px); } }
+
+/* 8. Numbers count up (script.js does the counting). They are hidden until then */
+.animate .play:not(.seen) .count { color: transparent; }
+
+/* 9. A yellow marker highlights the key fact, like the highlights in the city's report */
+.marker { background: linear-gradient(var(--yellow), var(--yellow)) no-repeat 0 60% / 100% 75%; }
+.animate .marker { background-size: 0 75%; }
+.animate .seen .marker { background-size: 100% 75%; transition: background-size 0.9s 1.9s ease-out; }
+
+/* 10. Buttons and tools lift slightly under the mouse */
+.animate .button, .animate .tools li { transition: transform 0.15s; }
+.animate .button:hover, .animate .tools li:hover { transform: translateY(-3px); }
+
+/* 11. The chess knight in the corner. He peeks over the edge, and jumps up to talk */
+.knight {
+  position: fixed;
+  right: 20px;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  pointer-events: none;  /* the empty space around it must not block clicks */
+}
+.knight[hidden] { display: none; }
+.horse {
+  width: 80px;
+  height: 95px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  pointer-events: auto;
+  transform: translateY(52%);
+}
+.horse img { display: block; width: 100%; height: 100%; }
+.talking .horse { transform: translateY(-8px); }
+.bubble {
+  position: relative;
+  width: 340px;
+  margin-bottom: 44px;
+  padding: 14px 40px 14px 16px;
+  border: 3px solid var(--night);
+  background: var(--white);
+  color: var(--night);
+  font-size: 16px;
+  line-height: 1.45;
+  visibility: hidden;
+}
+.talking .bubble { visibility: visible; pointer-events: auto; }
+.bubble::after {  /* the small corner that points at the knight */
+  content: "";
+  position: absolute;
+  right: -10px;
+  bottom: 14px;
+  width: 14px;
+  height: 14px;
+  border: solid var(--night);
+  border-width: 3px 3px 0 0;
+  background: var(--white);
+  transform: rotate(45deg);
+}
+.bubble strong { display: block; margin-bottom: 4px; color: var(--blue); }
+.bubble p { margin: 0; }
+.bubble a { color: var(--blue); }
+.counter { display: block; margin: 6px -24px 0 0; text-align: right; font-size: 13px; color: var(--grey); }
+.close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: none;
+  color: var(--night);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+.animate .horse { transition: transform 0.45s cubic-bezier(0.3, 1.6, 0.6, 1); }  /* goes a little too high, then settles */
+.animate .talking .bubble { transform-origin: right bottom; animation: bubble 0.35s 0.2s cubic-bezier(0.3, 1.5, 0.6, 1) backwards; }
+@keyframes bubble { from { opacity: 0; transform: scale(0.5); } }
+
+/* What Magnus does with a message. knight.js chooses the move */
+.animate .talking[data-move="nod"] img { animation: nod 0.3s; }
+.animate .talking[data-move="search"] img { animation: search 2s 0.5s step-end; }
+.animate .talking[data-move="shake"] img { animation: shake 0.15s 0.5s 5; }
+.animate .talking[data-move="cheer"] img { animation: cheer 0.45s 0.4s ease-out 3; }
+.animate .talking[data-move="bow"] img { transform-origin: 40% 100%; animation: bow 1.4s 0.5s ease-in-out; }
+@keyframes nod { 50% { transform: translateY(5px); } }
+@keyframes search { 0%, 50% { transform: scaleX(-1); } 25%, 75% { transform: none; } }
+@keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@keyframes cheer { 50% { transform: translateY(-26px); } }
+@keyframes bow { 35%, 65% { transform: rotate(-22deg); } }
+.confetti { position: absolute; left: 50%; top: 20%; width: 7px; height: 7px; pointer-events: none; }
+@media print { .knight { display: none; } }
+
+/* Tablets and phones: everything goes into one column */
+@media (max-width: 800px) {
+  .two, dl { grid-template-columns: 1fr; }
+  dl { gap: 2px; }
+  dt { margin-bottom: 6px; }
+  dd { margin-bottom: 22px; }
+  .slip dt, .slip dd { margin-bottom: 0; }
+  .wrap { padding-block: 40px; }
+  .intro { padding-block: 24px; }
+  .intro > div { flex-basis: 100%; }
+  nav { gap: 8px; }
+  .button { padding: 10px 14px; }
+  h1 { font-size: 54px; }
+  h2 { font-size: 42px; }
+  .tag .tag-number { font-size: 96px; }
+  .tag { padding-right: 20px; }
+  .slip dl { grid-template-columns: 1fr auto; }
+  .knight { right: 10px; gap: 12px; }
+  .horse { width: 60px; height: 71px; }
+  .bubble { width: min(270px, 100vw - 95px); margin-bottom: 30px; font-size: 15px; }
+  footer .wrap { padding-bottom: 360px; }  /* room for Magnus, so he does not cover the email button */
+}
