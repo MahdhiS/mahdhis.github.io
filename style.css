@@ -55,19 +55,21 @@ nav { display: flex; flex-wrap: wrap; gap: 12px; }
 .button.main { background: var(--yellow); color: var(--night); }
 .button:hover { text-decoration: underline; }
 
-/* Achievements */
-.awards { padding-block: 0 48px; }
-.awards ul { margin: 0; padding-left: 20px; }
-.awards li { margin-bottom: 6px; }
-
 /* On computers, the Kandy Lake picture sits behind the text, with me on the right.
    Phones show only the text, so it stays easy to read. */
 @media (min-width: 1100px) {
   header { background: url(images/header.jpg) right bottom / cover no-repeat; }
   .intro { padding-block: 64px 72px; flex-direction: column; align-items: flex-start; gap: 24px; }
   .intro > div { flex: none; max-width: 560px; }
-  .awards { padding-top: 32px; }
 }
+
+/* About me: my text on the left, achievements on the right */
+.about { display: grid; grid-template-columns: 3fr 2fr; gap: 32px 72px; }
+.about h3 { font-size: 24px; margin: 12px 0 8px; }
+.about p:last-child { margin-bottom: 0; }
+.about ul { list-style: none; margin: 0; padding: 0; }
+.about li { padding: 14px 0; border-top: 2px solid var(--soft); }
+.about strong { display: block; font-size: 21px; line-height: 1.3; color: var(--blue); }
 
 /* Projects */
 .subtitle { font-size: 22px; line-height: 1.35; font-weight: 700; margin-bottom: 24px; }
@@ -346,7 +348,7 @@ footer p:last-child { margin: 0; }
 
 /* Tablets and phones: everything goes into one column */
 @media (max-width: 800px) {
-  .two, dl { grid-template-columns: 1fr; }
+  .two, .about, dl { grid-template-columns: 1fr; }
   dl { gap: 2px; }
   dt { margin-bottom: 6px; }
   dd { margin-bottom: 22px; }
