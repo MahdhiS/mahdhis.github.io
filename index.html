@@ -46,51 +46,9 @@
 <body>
 
   <header>
-    <div class="sky">
-      <img class="banner" src="images/banner.jpg" width="1344" height="756"
-           alt="Pixel art of a person coding beside Kandy Lake at night, with the words: Hello world, I'm Mahdhi!">
-      <!-- Soft glows on top of the stars, the street lamps and the laptop in the picture -->
-      <span class="glow star" style="left: 54.3%; top: 12.7%"></span>
-      <span class="glow star" style="left: 37.9%; top: 18.8%"></span>
-      <span class="glow star" style="left: 11.8%; top: 13.1%"></span>
-      <span class="glow star" style="left: 44.1%; top: 1.9%"></span>
-      <span class="glow star" style="left: 84%; top: 7.7%"></span>
-      <span class="glow lamp" style="left: 3.1%; top: 56.2%"></span>
-      <span class="glow lamp" style="left: 8.1%; top: 56.7%"></span>
-      <span class="glow lamp" style="left: 14.3%; top: 58.3%"></span>
-      <span class="glow lamp" style="left: 23.8%; top: 58.3%"></span>
-      <span class="glow laptop" style="left: 26.4%; top: 77.0%"></span>
-      <span class="shooting-star"></span>
-      <!-- Data flows through the network, into the database, and up the chart to the big star.
-           In each circle, keyTimes says when it moves, as a share of the 8-second loop. -->
-      <svg class="flow" viewBox="0 52 1344 640" aria-hidden="true">
-        <circle r="4" opacity="0">
-          <animateMotion path="M305 127 L363 127 L433 194 L509 172 L578 172" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.05;0.4;1"/>
-          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.05;0.4;1"/>
-        </circle>
-        <circle r="4" opacity="0">
-          <animateMotion path="M305 172 L363 172 L433 100 L509 172 L578 172" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.05;0.4;1"/>
-          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.05;0.4;1"/>
-        </circle>
-        <circle r="4" opacity="0">
-          <animateMotion path="M305 217 L363 217 L433 148 L509 172 L578 172" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.05;0.4;1"/>
-          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.05;0.4;1"/>
-        </circle>
-        <circle r="5" opacity="0">
-          <animateMotion path="M668 172 L693 172 L730 133 L764 158 L833 87" dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5;0.75;1"/>
-          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.5;0.75;1"/>
-        </circle>
-        <circle class="big-star" cx="833" cy="87" r="46" opacity="0">
-          <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.74;0.78;0.95;1"/>
-        </circle>
-        <defs>
-          <radialGradient id="star-light"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
-        </defs>
-      </svg>
-    </div>
     <div class="wrap intro">
       <div>
-        <h1>Mahdhi Shafraz</h1>
+        <h1>Hello world,<br>I'm Mahdhi Shafraz!</h1>
         <p>I'm a third-year Data Science undergraduate at SLIIT, Sri Lanka. I build data pipelines and machine learning models, and I'm looking for an internship in data science or data engineering.</p>
       </div>
       <nav aria-label="Contact links">

@@ -40,18 +40,7 @@ a:focus-visible, .diagram:focus-visible { outline: 3px solid #4da3ff; outline-of
 .wrap { max-width: 1160px; margin: 0 auto; padding: 56px 20px; }
 
 /* Top of the page */
-.sky { overflow: hidden; position: relative; max-width: 1344px; margin: 0 auto; }
-.banner {
-  width: 100%;
-  aspect-ratio: 1344 / 640;
-  object-fit: cover;
-  object-position: 50% 45%;
-}
-/* On wide screens, fade the banner's sides into the background */
-@media (min-width: 1344px) {
-  .banner { mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent); }
-}
-.intro { display: flex; flex-wrap: wrap; gap: 20px 48px; justify-content: space-between; align-items: center; padding-block: 32px; }
+.intro { display: flex; flex-wrap: wrap; gap: 20px 48px; justify-content: space-between; align-items: center; padding-block: 72px 32px; }
 .intro > div { flex: 1 1 420px; }
 .intro p { margin: 0; font-size: 19px; }
 nav { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -70,6 +59,15 @@ nav { display: flex; flex-wrap: wrap; gap: 12px; }
 .awards { padding-block: 0 48px; }
 .awards ul { margin: 0; padding-left: 20px; }
 .awards li { margin-bottom: 6px; }
+
+/* On computers, the Kandy Lake picture sits behind the text, with me on the right.
+   Phones show only the text, so it stays easy to read. */
+@media (min-width: 1100px) {
+  header { background: url(images/header.jpg) right bottom / cover no-repeat; }
+  .intro { padding-block: 64px 72px; flex-direction: column; align-items: flex-start; gap: 24px; }
+  .intro > div { flex: none; max-width: 560px; }
+  .awards { padding-top: 32px; }
+}
 
 /* Projects */
 .subtitle { font-size: 22px; line-height: 1.35; font-weight: 700; margin-bottom: 24px; }
@@ -212,53 +210,7 @@ footer p:last-child { margin: 0; }
    script.js adds .animate to the page, and .seen to a .play box when it scrolls into view.
    Without JavaScript, or if the visitor prefers less motion, everything is simply shown. */
 
-/* 1. The banner: stars twinkle, lamps and the laptop glow */
-.glow, .flow { display: none; }
-.animate .glow {
-  display: block;
-  position: absolute;
-  width: 3%;
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  background: radial-gradient(circle, rgb(255 226 130 / 0.8), transparent 65%);
-  animation: glow 5s ease-in-out infinite;
-}
-.animate .lamp { width: 6%; animation-duration: 7s; }
-.animate .laptop {
-  width: 22%;
-  background: radial-gradient(circle, rgb(130 235 225 / 0.4), transparent 65%);
-  animation-duration: 6s;
-}
-.animate .glow:nth-of-type(2n) { animation-delay: -1.7s; }
-.animate .glow:nth-of-type(3n) { animation-delay: -3.4s; }
-@keyframes glow { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
-
-/* The moving dots in the banner */
-.animate .flow { display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.sky .flow { fill: #fffbe6; filter: drop-shadow(0 0 5px var(--yellow)); }
-.big-star { fill: url(#star-light); }
-
-/* A shooting star crosses the sky every 12 seconds */
-.shooting-star { display: none; }
-.animate .shooting-star {
-  display: block;
-  position: absolute;
-  left: 96%;
-  top: 3%;
-  width: 9%;
-  height: 2px;
-  background: linear-gradient(to right, #fffbe6, transparent);
-  opacity: 0;
-  animation: shoot 12s linear 3s infinite;
-}
-@keyframes shoot {
-  0% { opacity: 0; transform: rotate(-22deg) translateX(0); }
-  1% { opacity: 1; }
-  6% { opacity: 0; transform: rotate(-22deg) translateX(-300%); }
-  100% { opacity: 0; transform: rotate(-22deg) translateX(-300%); }
-}
-
-/* 2. The shelf tag swings once from its hole */
+/* 1. The shelf tag swings once from its hole */
 .tag { transform-origin: 29px 50%; }
 .animate .tag.seen { animation: swing 1.2s ease-out; }
 @keyframes swing {
@@ -268,25 +220,25 @@ footer p:last-child { margin: 0; }
   100% { transform: rotate(-1.2deg); }
 }
 
-/* 3. Bars grow from left to right */
+/* 2. Bars grow from left to right */
 .animate .bar, .animate .split { clip-path: inset(0 100% 0 0); }
 .animate .seen .bar, .animate .seen .split { clip-path: inset(0); transition: clip-path 0.9s ease-out; }
 
-/* 4. The order slip prints, line by line */
+/* 3. The order slip prints, line by line */
 .animate .slip { clip-path: inset(0 0 100% 0); }
 .animate .seen .slip { clip-path: inset(0); transition: clip-path 1.4s steps(9); }
 
-/* 5. The three plates that were not inspected appear, one after the other */
+/* 4. The three plates that were not inspected appear, one after the other */
 .animate .plates .missed { opacity: 0; }
 .animate .seen .plates .missed { opacity: 1; transition: opacity 0.6s 0.4s; }
 .animate .seen .plates .missed:nth-child(9) { transition-delay: 0.9s; }
 .animate .seen .plates .missed:nth-child(10) { transition-delay: 1.4s; }
 
-/* 6. The blue line above each part draws itself */
+/* 5. The blue line above each part draws itself */
 .animate .part::before { transform: scaleX(0); transform-origin: left; }
 .animate .part.seen::before { transform: none; transition: transform 0.8s ease-out; }
 
-/* 7. Tool names appear one after the other */
+/* 6. Tool names appear one after the other */
 .animate .tools li { opacity: 0; }
 .animate .tools.seen li { opacity: 1; animation: pop 0.35s ease-out backwards; }
 .animate .tools li:nth-child(2) { animation-delay: 0.07s; }
@@ -296,19 +248,19 @@ footer p:last-child { margin: 0; }
 .animate .tools li:nth-child(6) { animation-delay: 0.35s; }
 @keyframes pop { from { opacity: 0; transform: translateY(8px); } }
 
-/* 8. Numbers count up (script.js does the counting). They are hidden until then */
+/* 7. Numbers count up (script.js does the counting). They are hidden until then */
 .animate .play:not(.seen) .count { color: transparent; }
 
-/* 9. A yellow marker highlights the key fact, like the highlights in the city's report */
+/* 8. A yellow marker highlights the key fact, like the highlights in the city's report */
 .marker { background: linear-gradient(var(--yellow), var(--yellow)) no-repeat 0 60% / 100% 75%; }
 .animate .marker { background-size: 0 75%; }
 .animate .seen .marker { background-size: 100% 75%; transition: background-size 0.9s 1.9s ease-out; }
 
-/* 10. Buttons and tools lift slightly under the mouse */
+/* 9. Buttons and tools lift slightly under the mouse */
 .animate .button, .animate .tools li { transition: transform 0.15s; }
 .animate .button:hover, .animate .tools li:hover { transform: translateY(-3px); }
 
-/* 11. The chess knight in the corner. He peeks over the edge, and jumps up to talk */
+/* 10. The chess knight in the corner. He peeks over the edge, and jumps up to talk */
 .knight {
   position: fixed;
   right: 20px;
@@ -404,7 +356,7 @@ footer p:last-child { margin: 0; }
   .intro > div { flex-basis: 100%; }
   nav { gap: 8px; }
   .button { padding: 10px 14px; }
-  h1 { font-size: 54px; }
+  h1 { font-size: min(54px, 12vw); }  /* keeps my name on one line on small phones */
   h2 { font-size: 42px; }
   .tag .tag-number { font-size: 96px; }
   .tag { padding-right: 20px; }
